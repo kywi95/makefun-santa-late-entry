@@ -3,6 +3,8 @@
 # Joke-nya: keterlambatan Santa disalahkan ke birokrasi rusa kutub —
 # serikat rusa menuntut GPS, sementara Rudolph mogok jadi lampu depan.
 # Dua keluhan modern bertabrakan dengan mitos Natal; punchline di akhir.
+# Revisi: "headlight" dibiarkan menutup kalimat agar mogoknya Rudolph
+# jadi gambar terakhir yang diingat juri.
 ENTRY = (
     "Sorry I'm late — the reindeer union demanded GPS, "
     "and Rudolph refused to be the headlight."
